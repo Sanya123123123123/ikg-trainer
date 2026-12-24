@@ -1,0 +1,17 @@
+{
+  "name": "Инженерная компьютерная графика — тренажёр",
+  "short_name": "ИКГ тест",
+  "description": "Подготовка к дифференцированному зачёту: 30 вопросов + 3 из образца билета, тест с вариантами ответа.",
+  "lang": "ru",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#f4f6fb",
+  "theme_color": "#163a8f",
+  "icons": [
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
